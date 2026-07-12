@@ -1,0 +1,6 @@
+{
+  "pythonPath": "backend/venv/Scripts/python.exe",
+  "extraPaths": [
+    "backend"
+  ]
+}
